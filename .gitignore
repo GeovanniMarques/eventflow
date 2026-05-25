@@ -1,0 +1,57 @@
+# Impede que arquivos desnecessários, temporários e sensíveis sejam
+# enviados ao GitHub.
+
+# Ambiente virtual
+venv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+db.sqlite3
+media/
+
+# Variáveis de ambiente
+.env
+# Aqui ficam:
+# - SECRET_KEY
+# - senhas
+# - tokens
+# - credenciais
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Coverage/testes
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Node (caso use frontend futuramente)
+node_modules/
+
+# Build/static
+staticfiles/
